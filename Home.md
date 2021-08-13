@@ -45,5 +45,7 @@ server {
 ```
 **Note:** Make sure to point \<SiteDomain\> to 127.0.0.1 in your host file
 
+Run `npm run build && sls offline --stage staging --noTimeout --host 0.0.0.0` inside the workspace shell
+
 ## Windows
 In Windows 10 you might run into an error where on `npm run deploy-*` it will stop because of too many files opened. At the moment, it is not yet fixed.
